@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvTitre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ajouter une séance"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <EditText
+            android:id="@+id/etNomSeance"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Nom de la séance (ex: Jambes)"
+            android:layout_marginTop="24dp"
+            android:inputType="text"
+            app:layout_constraintTop_toBottomOf="@id/tvTitre"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/labelDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Date prévue :"
+            android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@id/etNomSeance"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <Button
+            android:id="@+id/btnDatePickerSeance"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Choisir une date"
+            android:layout_marginTop="8dp"
+            app:layout_constraintTop_toBottomOf="@id/labelDate"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/labelNiveau"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Niveau :"
+            android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@id/btnDatePickerSeance"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <Spinner
+            android:id="@+id/spinnerNiveauSeance"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            app:layout_constraintTop_toBottomOf="@id/labelNiveau"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <EditText
+            android:id="@+id/etDureeEstimee"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Durée estimée (minutes)"
+            android:layout_marginTop="16dp"
+            android:inputType="number"
+            app:layout_constraintTop_toBottomOf="@id/spinnerNiveauSeance"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <EditText
+            android:id="@+id/etTypeSeance"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Type (ex: Cardio, Musculation)"
+            android:layout_marginTop="16dp"
+            android:inputType="text"
+            app:layout_constraintTop_toBottomOf="@id/etDureeEstimee"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <Button
+            android:id="@+id/btnEnregistrerSeance"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Enregistrer la séance"
+            android:layout_marginTop="32dp"
+            app:layout_constraintTop_toBottomOf="@id/etTypeSeance"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <Button
+            android:id="@+id/btnRetour"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Annuler"
+            android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@id/btnEnregistrerSeance"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

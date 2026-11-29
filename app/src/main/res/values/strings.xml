@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">GetFit</string>
+
+    <!-- Strings pour pages de création/modification de profile -->
+    <string name="nouveau_profile">Nouveau profile</string>
+    <string name="modifier_profile">Modifier le profile</string>
+    <string name="supprimer_profile">Supprimer le profile</string>
+    <string name="changer_profile">Changer de profile</string>
+    <string name="creer_profile">Créer un nouveau profile</string>
+    <string name="mon_profile">Mon profile</string>
+    <string name="choisir_image">Choisir une image</string>
+    <string name="description_image">Image de profile</string>
+    <string name="username">Nom d\'utilisateur</string>
+    <string name="exemple_username">ex : "Jean Tremblay" ...</string>
+    <string name="date_naissance">Date de naissance</string>
+    <string name="choisir_date">Choisir une date</string>
+    <string name="sexe">Sexe</string>
+    <string name="homme">Homme</string>
+    <string name="femme">Femme</string>
+    <string name="autre">Autre</string>
+    <string name="taille">Taille</string>
+    <string name="cm">Cm</string>
+    <string name="po">Po</string>
+    <string name="poids">Poids</string>
+    <string name="lb">Lb</string>
+    <string name="kg">Kg</string>
+    <string name="niveau_activite">Niveau d\'activité</string>
+    <string name="save">Sauvegarder</string>
+    <string name="retour_accueil">Retour à l\'accueil</string>
+
+    <string name="progression_exercice">Exercice %1$d / %2$d</string>
+    <string name="label_repetitions">%1$d répétitions</string>
+    <string name="titre_seance_terminee">Séance terminée 🎉</string>
+    <string name="message_seance_terminee">Bravo ! Votre séance est enregistrée. Retour à l\'accueil.</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_pause">⏸ Pause</string>
+    <string name="btn_reprendre">▶ Reprendre</string>
+    <string name="minuteur_zero">00:00</string>
+</resources>

@@ -1,0 +1,78 @@
+# J-P: Ce fichier a été généré par l'IA
+
+# =====================
+# Android
+# =====================
+*.apk
+*.aab
+*.ap_
+*.dex
+bin/
+gen/
+out/
+release/
+
+# =====================
+# Gradle
+# =====================
+.gradle/
+build/
+**/build/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+.gradletasknamecache
+
+# =====================
+# Android Studio / IntelliJ
+# =====================
+.idea/
+*.iml
+*.iws
+*.ipr
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Fichiers locaux de configuration IDE
+local.properties
+*.xml.bak
+
+# =====================
+# Kotlin
+# =====================
+*.class
+*.kotlin_module
+
+# =====================
+# Signatures et clés
+# =====================
+*.jks
+*.keystore
+
+# =====================
+# Logs et temporaires
+# =====================
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# =====================
+# Windows
+# =====================
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# =====================
+# Linux / macOS
+# =====================
+.DS_Store
+.Spotlight-V100
+.Trashes
+*~
+.nfs*

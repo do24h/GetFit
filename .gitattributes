@@ -1,0 +1,31 @@
+# J-P: Ce fichier a été généré par l'IA afin d'éviter les problèmes entre CRLF et LF
+
+# Normalisation par défaut : LF dans le dépôt, conversion automatique selon l'OS
+* text=auto
+
+# Fichiers texte — toujours LF dans le dépôt
+*.kt        text eol=lf
+*.kts       text eol=lf
+*.xml       text eol=lf
+*.json      text eol=lf
+*.md        text eol=lf
+*.toml      text eol=lf
+*.properties text eol=lf
+*.yml       text eol=lf
+*.yaml      text eol=lf
+*.txt       text eol=lf
+
+# Scripts — fins de ligne spécifiques à l'OS
+gradlew     text eol=lf
+gradlew.bat text eol=crlf
+
+# Fichiers binaires — pas de conversion
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+*.webp      binary
+*.keystore  binary
+*.jks       binary
+*.apk       binary
+*.aab       binary

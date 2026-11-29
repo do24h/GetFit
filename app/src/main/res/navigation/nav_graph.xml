@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/seanceFragment">
+    <fragment
+        android:id="@+id/seanceFragment"
+        android:name="com.example.getfit.view.SeanceFragment"
+        android:label="Séance">
+
+        <argument
+            android:name="seanceId"
+            app:argType="long" />
+
+        <action
+            android:id="@+id/action_seanceFragment_to_accueilFragment"
+            app:destination="@id/accueilFragment" />
+    </fragment>
+
+    <activity
+        android:id="@+id/accueilFragment"
+        android:name="com.example.getfit.view.AccueilActivity"
+        android:label="Accueil" />
+
+</navigation>

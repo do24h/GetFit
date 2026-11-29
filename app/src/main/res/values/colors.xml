@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- New Dynamic Palette -->
+    <color name="primary">#7857B0</color> <!-- Purple -->
+    <color name="primary_variant">#5A3E8E</color>
+    <color name="accent">#EC4899</color> <!-- Pink -->
+    <color name="secondary">#EC4899</color>
+
+    <color name="background">#FDFCFE</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="error">#EF4444</color>
+    <color name="success">#10B981</color>
+</resources>
